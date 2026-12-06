@@ -53,6 +53,8 @@ public class Player extends Actor
     public void transitionToGameWonWorld(){
         World gameWonWorld = new GameWonWorld(); 
         Greenfoot.setWorld(gameWonWorld);
+        Greenfoot.playSound("winning.wav");
+        Greenfoot.setWorld(new GameWonWorld());
     }
     
     public boolean isGameWon(){
