@@ -14,10 +14,13 @@ public class MyWorld extends World
      * 
      */
     private int score = 0;
+    private GreenfootSound backgroundMusic = new GreenfootSound("music.wav");
     public MyWorld()
     {    
         // Create a new world with 600x400 cells with a cell size of 1x1 pixels.
         super(600, 400, 1); 
+        
+        backgroundMusic.playLoop();
         
         Player player = new Player();
         addObject(player, 300, 350); 
@@ -33,7 +36,7 @@ public class MyWorld extends World
             int x = Greenfoot.getRandomNumber(600); 
             addObject(object, x, 0);
         }
-        if (Greenfoot.getRandomNumber(100) == 0)
+        if (Greenfoot.getRandomNumber(50) == 0)
         { 
             BadObject object = new BadObject(); 
             int x = Greenfoot.getRandomNumber(600);
